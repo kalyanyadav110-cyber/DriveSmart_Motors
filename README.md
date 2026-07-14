@@ -1,20 +1,20 @@
-# DriveSmart Motors — Database Application (Task 6)
+# DriveSmart Motors  Database Application (Task 6)
 
 A Streamlit GUI for the DriveSmart Motors Ltd Car Dealer Management System,
 connecting directly to the PostgreSQL database built in Tasks 2–4.
 
 ## Features
-- **Dashboard** — live KPI cards + charts (top-selling makes, monthly revenue trend)
-- **Tables** — browse and download every table (Cars, Customers, Staff, Sales, Services)
-- **Queries** — run all 15 queries from Task 5, with SQL shown on demand
-- **Use Cases** — 6 real business operations: Add Customer, Add Car, Register Sale
+- **Dashboard** live KPI cards + charts (top-selling makes, monthly revenue trend)
+- **Tables**    browse and download every table (Cars, Customers, Staff, Sales, Services)
+- **Queries**   run all 15 queries from Task 5, with SQL shown on demand
+- **Use Cases** 6 real business operations: Add Customer, Add Car, Register Sale
   (atomic transaction that also flips the car to Sold), Book Service, Search Stock,
   Update Price
 
 ## Project structure
 ```
 drivesmart_app/
-├── app.py            # UI only — pages, forms, layout
+├── app.py            # UI only  pages, forms, layout
 ├── database.py        # connection + run_query / run_action / run_transaction
 ├── queries.py          # the 15 Task 5 queries as data
 ├── use_cases.py        # the 6 business operations (Task 6a)
